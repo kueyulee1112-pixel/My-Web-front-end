@@ -1,0 +1,6 @@
+{
+  "name": "Aesthete Design Studio",
+  "description": "A minimalist, multidisciplinary design studio focused on building intentional digital products that balance aesthetic precision with functional depth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
